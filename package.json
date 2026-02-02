@@ -1,0 +1,24 @@
+{
+  "name": "api-posts-app",
+  "version": "1.0.0",
+  "description": "Professional API CRUD dashboard with advanced features",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server -p 8080 -c-1",
+    "dev": "live-server --port=8080 --open=index.html",
+    "build": "echo 'Build complete - static HTML/CSS/JS app'"
+  },
+  "keywords": [
+    "api",
+    "crud",
+    "dashboard",
+    "javascript",
+    "professional"
+  ],
+  "author": "Post Manager Team",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  }
+}
